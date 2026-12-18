@@ -1,0 +1,24 @@
+{
+  "name": "avatar-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "clone-voice": "node scripts/01-clone-voice.mjs",
+    "add-look": "node scripts/02-add-look.mjs",
+    "voiceover": "node scripts/03-voiceover.mjs",
+    "avatar": "node scripts/04-avatar-video.mjs",
+    "render": "node scripts/05-render.mjs",
+    "make": "node scripts/make.mjs",
+    "batch": "node scripts/batch.mjs",
+    "studio": "remotion studio remotion/index.ts",
+    "demo": "node scripts/demo.mjs"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.550",
+    "@remotion/cli": "^4.0.550",
+    "@remotion/renderer": "^4.0.550",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.550"
+  }
+}
